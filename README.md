@@ -1,26 +1,13 @@
-# AI Face Recognition Attendance System
+# Face Recognition Attendance System
+
+An AI-based attendance system using Face Recognition.
 
 ## Technologies Used
-
 - Python
 - OpenCV
 - MTCNN
 - FaceNet
-- NumPy
-- Tkinter
-- SQLite
+- Scikit-learn
+- Streamlit
 
-## Features
-
-- Face Detection
-- Face Recognition
-- Student Registration
-- Attendance Management
-- CSV Attendance
-- GUI Dashboard
-
-## Run
-
-```bash
-python app.py
-```
+Developer: Mayank Sharma
