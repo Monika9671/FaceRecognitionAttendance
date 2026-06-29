@@ -10,4 +10,3 @@ An AI-based attendance system using Face Recognition.
 - Scikit-learn
 - Streamlit
 
-Developer: Mayank Sharma
